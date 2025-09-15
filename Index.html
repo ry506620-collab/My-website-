@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Education & Shayari Hub</title>
+  <meta name="description" content="Free notes, PDFs, GK और motivational shayari — पढ़ने और डाउनलोड करने के लिए।" />
+  <style>
+    /* Basic reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Arial, Helvetica, sans-serif;line-height:1.5;background:#f3f6fb;color:#222}
+    a{color:inherit}
+    /* Header / Nav */
+    .nav{
+      background:#0b66c3;color:white;padding:12px 16px;position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;
+    }
+    .nav .brand{font-weight:700;font-size:1.1rem}
+    .nav .links{display:flex;gap:12px}
+    .nav a{color:white;text-decoration:none;padding:8px 10px;border-radius:6px}
+    .nav a:hover{background:rgba(255,255,255,0.12)}
+    /* Hero */
+    .hero{padding:30px 16px;text-align:center;background:linear-gradient(90deg,#74ebd5,#ACB6E5);color:#063046}
+    .hero h1{font-size:1.8rem;margin-bottom:8px}
+    .hero p{opacity:.9}
+    /* Container */
+    .container{max-width:1000px;margin:22px auto;padding:0 12px}
+    /* Grid */
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    @media(max-width:880px){ .grid{grid-template-columns:1fr} .nav .links{display:none} }
+    /* Card */
+    .card{background:white;padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(10,20,40,0.06)}
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+    .section-title h2{font-size:1.1rem}
+    /* Notes list */
+    .note{padding:10px;border-radius:8px;border:1px solid #eef2f7;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+    .note .left{max-width:70%}
+    .badge{background:#e6f0ff;color:#064a9d;padding:6px 8px;border-radius:6px;font-size:0.85rem}
+    .btn{background:#0b66c3;color:white;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn:hover{opacity:.95}
+    /* Shayari */
+    .shayari-item{padding:12px;border-left:4px solid #f7b267;background:#fffaf5;border-radius:6px;margin-bottom:10px}
+    .shayari-text{font-size:1.01rem;margin-bottom:6px}
+    .author{font-size:0.85rem;color:#555}
+    /* Footer */
+    footer{margin-top:20px;text-align:center;padding:18px;color:#666;font-size:0.95rem}
+    /* Small utilities */
+    .small{font-size:0.9rem;color:#444}
+    .search{width:100%;padding:10px;border-radius:8px;border:1px solid #d7e3f0;margin-bottom:12px}
+    /* Contact form */
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #d7e3f0;margin-bottom:8px}
+    form button{background:#0b66c3;color:white;padding:10px 12px;border-radius:8px;border:0;font-weight:700}
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <div class="nav">
+    <div class="brand">Education & Shayari Hub</div>
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#notes">Notes</a>
+      <a href="#shayari">Shayari</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <h1>नमस्ते — Free Notes & Motivational Shayari</h1>
+    <p>Class notes, PDFs और रोज़ की motivational lines — सब एक जगह। नीचे से अपना सेक्शन चुनें और डाउनलोड/शेयर करें।</p>
+  </section>
+
+  <div class="container">
+    <div class="grid">
+
+      <!-- Main Column -->
+      <main>
+
+        <!-- Notes Section -->
+        <div id="notes" class="card" style="margin-bottom:16px">
+          <div class="section-title">
+            <h2>📚 Important Notes & PDFs</h2>
+            <span class="small">Free Downloads</span>
+          </div>
+
+          <!-- Search box (local) -->
+          <input id="noteSearch" class="search" placeholder="Notes search — जैसे: 'Class 10 History'">
+
+          <!-- Example notes (placeholders) -->
+          <div class="note">
+            <div class="left">
+              <div style="font-weight:700">Class 10 — History Short Notes</div>
+              <div class="small">10 pages • Important Dates • Chapterwise</div>
+            </div>
+            <!-- Replace href with your PDF file path after uploading -->
+            <div><a class="btn" href="files/class10-history.pdf" download>Download</a></div>
+          </div>
+
+          <div class="note">
+            <div class="left">
+              <div style="font-weight:700">Class 12 — Maths Formula Sheet</div>
+              <div class="small">4 pages • Quick formula list</div>
+            </div>
+            <div><a class="btn" href="files/class12-maths.pdf" download>Download</a></div>
+          </div>
+
+          <div class="note">
+            <div class="left">
+              <div style="font-weight:700">GK — Current Affairs (Monthly)</div>
+              <div class="small">PDF • Monthly compilation</div>
+            </div>
+            <div><a class="btn" href="files/gk-current.pdf" download>Download</a></div>
+          </div>
+
+          <p class="small" style="margin-top:12px">नोट: ऊपर की `href="files/..."` वाली लिंकें अभी placeholders हैं — Acode में एक `files` नाम का फोल्डर बनाकर वहाँ अपनी PDFs अपलोड कर दो और लिंक वही रखो।</p>
+        </div>
+
+        <!-- Shayari Section -->
+        <div id="shayari" class="card">
+          <div class="section-title">
+            <h2>💬 Motivational Shayari / Quotes</h2>
+            <span class="small">Share करने योग्य</span>
+          </div>
+
+          <div class="shayari-item">
+            <div class="shayari-text">सपने वो नहीं जो हम सोते वक्त देखते हैं, सपने वो हैं जो हमें सोने नहीं देते।</div>
+            <div class="author">— Unknown</div>
+          </div>
+
+          <div class="shayari-item">
+            <div class="shayari-text">कभी हार मत मानो, क्योंकि बस एक कदम और फायदा दे सकता है।</div>
+            <div class="author">— Motivation Hub</div>
+          </div>
+
+          <div class="shayari-item">
+            <div class="shayari-text">छोटी-छोटी कोशिशें बड़ी कामयाबी की शुरुआत होती हैं।</div>
+            <div class="author">— Author</div>
+          </div>
+
+          <p class="small" style="margin-top:8px">इन शायरीज़ को कॉपी करके social पर डालो — ट्रैफिक बढ़ेगा।</p>
+        </div>
+
+      </main>
+
+      <!-- Right Sidebar -->
+      <aside>
+        <div class="card" style="margin-bottom:16px">
+          <div class="section-title"><h2>Quick Links</h2></div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <a class="btn" href="#notes">All Notes</a>
+            <a class="btn" href="#shayari">Latest Shayari</a>
+            <a class="btn" href="#about">About</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-title"><h2>Subscribe</h2></div>
+          <p class="small">अपना ईमेल डालकर नए नोट्स की जानकारी लो:</p>
+          <input id="subEmail" placeholder="आपका ईमेल">
+          <button onclick="subscribe()">Subscribe</button>
+          <p id="subMsg" class="small" style="margin-top:8px;color:green;display:none">धन्यवाद! आपने सब्सक्राइब कर लिया।</p>
+        </div>
+
+      </aside>
+    </div>
+
+    <!-- About -->
+    <div id="about" class="card" style="margin-top:18px">
+      <div class="section-title"><h2>About</h2></div>
+      <p class="small">यह demo वेबसाइट एक शुरूआती नमूना है — आप यहाँ अपने study notes, downloadable PDFs और motivational content डालकर students और visitors ला सकते हो। बाद में जब ट्रैफिक बढ़े तब Ads (Google AdSense), Affiliate links और paid notes से पैसे कमाना आसान होगा।</p>
+    </div>
+
+    <!-- Contact -->
+    <div id="contact" class="card" style="margin-top:12px">
+      <div class="section-title"><h2>Contact</h2></div>
+      <p class="small">नीचे मैसेज भेजो (यहाँ सिर्फ लोकल demo है; बाद में आप इसे server पर भेजने योग्य बना सकते हो):</p>
+      <form onsubmit="contactSubmit(event)">
+        <input id="name" placeholder="तुम्हारा नाम" required>
+        <input id="email" placeholder="ईमेल (optional)">
+        <textarea id="message" rows="4" placeholder="संदेश" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="contactMsg" class="small" style="margin-top:8px;color:green;display:none">Message saved locally (demo). जब आप इसे host करोगे तब इसे server पर भेजना होगा।</p>
+    </div>
+
+    <footer>
+      © <span id="year"></span> Education & Shayari Hub — बने रहो सीखते और आगे बढ़ते रहो.
+    </footer>
+  </div>
+
+  <script>
+    // small helpers (local demo only)
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    function subscribe(){
+      var e = document.getElementById('subEmail').value.trim();
+      if(!e){ alert('पहले ईमेल डालो'); return; }
+      document.getElementById('subMsg').style.display = 'block';
+      // demo: save in localStorage
+      let arr = JSON.parse(localStorage.getItem('subs')||'[]');
+      arr.push({email:e,at:new Date().toISOString()});
+      localStorage.setItem('subs', JSON.stringify(arr));
+      document.getElementById('subEmail').value='';
+    }
+
+    function contactSubmit(ev){
+      ev.preventDefault();
+      let name = document.getElementById('name').value.trim();
+      let email = document.getElementById('email').value.trim();
+      let msg = document.getElementById('message').value.trim();
+      if(!name||!msg){ alert('Name और Message ज़रूरी है'); return; }
+      // demo: save message to localStorage
+      let msgs = JSON.parse(localStorage.getItem('msgs')||'[]');
+      msgs.push({name:name,email:email,msg:msg,at:new Date().toISOString()});
+      localStorage.setItem('msgs', JSON.stringify(msgs));
+      document.getElementById('contactMsg').style.display='block';
+      document.getElementById('name').value=''; document.getElementById('email').value=''; document.getElementById('message').value='';
+    }
+
+    // simple search for notes (client-side)
+    document.getElementById('noteSearch').addEventListener('input', function(){
+      let q = this.value.toLowerCase();
+      document.querySelectorAll('.note').forEach(function(n){
+        if(n.innerText.toLowerCase().includes(q)) n.style.display = 'flex'; else n.style.display='none';
+      });
+    });
+  </script>
+</body>
+</html>
